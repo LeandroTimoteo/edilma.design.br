@@ -1,0 +1,35 @@
+{
+  "name": "edilma-design-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@10.9.9",
+  "scripts": {
+    "dev": "next dev",
+    "predev": "node scripts/prepare-gallery.cjs",
+    "prebuild": "node scripts/clean-next-cache.cjs && node scripts/prepare-gallery.cjs",
+    "build": "next build",
+    "start": "next start",
+    "check": "tsc --noEmit",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "15.5.31",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "15.5.31",
+    "postcss": "8.5.23",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "postcss": "8.5.23"
+  }
+}
