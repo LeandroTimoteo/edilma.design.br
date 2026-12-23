@@ -118,7 +118,7 @@ O upload não envia o arquivo para um banco ou servidor: ele apenas preserva o n
 
 Esta versão não processa pagamentos, reservas, estoque ou confirmação automática de entrega. O pedido é enviado como uma solicitação pelo WhatsApp para:
 
-- **WhatsApp:** `+55 (83) 98141-7995`
+- **WhatsApp:** [+55 (83) 98141-7995](https://wa.me/5583981417995)
 - **Instagram:** [@edilmasat.design](https://www.instagram.com/edilmasat.design/)
 
 Para operar pagamentos e gestão completa de pedidos, será necessário integrar um checkout, um gateway de pagamento e uma base de dados ou plataforma comercial.
@@ -127,8 +127,9 @@ Para operar pagamentos e gestão completa de pedidos, será necessário integrar
 
 Desenvolvido por **Leandro Timoteo**.
 
+- **Engenharia de Software:** [Leandro Timoteo](https://www.linkedin.com/in/leandro-tim%C3%B3teo-ads)
+- **WhatsApp:** [+55 (83) 98783-0223](https://wa.me/5583987830223)
 - GitHub: [LeandroTimoteo](https://github.com/LeandroTimoteo)
-- LinkedIn: [Leandro Timóteo](https://www.linkedin.com/in/leandro-tim%C3%B3teo-ads)
 - E-mail: [leandrinhots6@gmail.com](mailto:leandrinhots6@gmail.com)
 - Repositório: [edilma.design.br](https://github.com/LeandroTimoteo/edilma.design.br)
 
