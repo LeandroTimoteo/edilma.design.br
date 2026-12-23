@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" fill="#f4eddf"/>
+  <circle cx="1030" cy="85" r="190" fill="#d9aa92" opacity=".42"/>
+  <circle cx="1080" cy="260" r="120" fill="#315847" opacity=".18"/>
+  <path d="M70 0h18v320H70z" fill="#c66d4f" opacity=".88"/>
+  <text x="130" y="150" fill="#18332a" font-family="Georgia, serif" font-size="82">Edilma &amp; Design</text>
+  <text x="134" y="205" fill="#9a5140" font-family="Arial, sans-serif" font-size="28" letter-spacing="5">PRESENTES PERSONALIZADOS</text>
+  <path d="M134 236h330" stroke="#315847" stroke-width="3"/>
+  <text x="134" y="278" fill="#315847" font-family="Arial, sans-serif" font-size="22">Sua ideia, feita com carinho.</text>
+</svg>
